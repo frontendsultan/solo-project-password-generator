@@ -1,3 +1,95 @@
+:root {
+    --green:#10B981;
+}
+
 body {
     margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1C1C1C;
+    min-height: 100vh;
+    font-family: 'Karla',sans-serif;
+
+}
+
+.container {
+    padding-inline: 52px;
+    padding-top: 115px;
+    display: flex;
+    align-items: center;
+    width:90%;
+    max-width: 550px;
+    /* outline:1px solid  blue; */
+    /* min-height: 550px; */
+    background: #1F2937;
+
+}
+
+h1 {
+    
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+line-height: 40px;
+letter-spacing: -2.5%;
+color:white;
+
+}
+.style-green {
+    color: var(--green);
+
+}
+
+p {
+    margin-top:10px;
+    color:#D5D4D8;
+}
+.password-length h2 {
+    color:var(--green);
+}
+
+.password-length input {
+    padding:5px 10px;
+    color:white;
+    background-color: transparent;
+    border: 1px solid var(--green)
+}
+
+button {
+    margin-top:10px;
+    padding:10px 20px;
+    background-color: var(--green);;
+    color:white;
+    border-radius: 6px;
+    border:none;
+}
+
+hr {
+    margin-block: 35px;
+}
+.container-password {
+    display: flex;
+    justify-content: center;
+}
+
+.password {
+    min-height: 39px;
+    min-width: 211px;
+   font-family: 'Inter',sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+padding:10px 20px;
+/* outline:1px solid red; */
+margin-bottom: 115px;
+background: #273549;
+color:var(--green)
+}
+
+.password + .password {
+    margin-left: 24px;
 }
